@@ -1,0 +1,7 @@
+{
+  "name": "Yelp Adaptive",
+  "description": "A GenUI-powered accessibility app for Deaf users that adapts interfaces based on Yelp location data.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
