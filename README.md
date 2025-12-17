@@ -1,5 +1,3 @@
-![Yelp Adaptive banner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
-
 ![Home page screenshot](home-page.png)
 
 # Yelp Adaptive
